@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b71c1c"/><stop offset="1" stop-color="#ef5350"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="680" cy="90" r="170" fill="#fff" fill-opacity="0.10"/>
+  <circle cx="90" cy="440" r="130" fill="#fff" fill-opacity="0.10"/>
+  <circle cx="400" cy="210" r="115" fill="#fff" fill-opacity="0.18"/>
+  <text x="400" y="248" font-size="130" text-anchor="middle" font-family="Noto Color Emoji, Apple Color Emoji, Segoe UI Emoji, sans-serif">🩸</text>
+  <rect x="0" y="370" width="800" height="130" fill="#000" fill-opacity="0.28"/>
+  <text x="400" y="438" font-size="40" font-weight="bold" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif">Blood Donation</text>
+</svg>

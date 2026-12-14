@@ -1,0 +1,83 @@
+.image-placeholder {
+  height: 180px;
+  background-color: #dee2e6;
+  color: #6c757d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+/* ---------- Main colors ---------- */
+:root {
+  --main-blue: #0b2545;
+  --main-gold: #e0a800;
+}
+
+/* Navbar and Bootstrap primary button use the dark blue */
+.navbar.bg-primary {
+  background-color: var(--main-blue) !important;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--main-blue);
+  --bs-btn-border-color: var(--main-blue);
+  --bs-btn-hover-bg: #13376b;
+  --bs-btn-hover-border-color: #13376b;
+  --bs-btn-active-bg: #13376b;
+  --bs-btn-active-border-color: #13376b;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--main-blue);
+  --bs-btn-border-color: var(--main-blue);
+  --bs-btn-hover-bg: var(--main-blue);
+  --bs-btn-hover-border-color: var(--main-blue);
+  --bs-btn-active-bg: var(--main-blue);
+  --bs-btn-active-border-color: var(--main-blue);
+}
+
+/* Gold button */
+.btn-gold {
+  background-color: var(--main-gold);
+  border-color: var(--main-gold);
+  color: #000;
+  font-weight: 600;
+}
+.btn-gold:hover {
+  background-color: #c79400;
+  border-color: #c79400;
+  color: #000;
+}
+
+/* ---------- Home page ---------- */
+.hero {
+  background:
+    linear-gradient(rgba(11, 37, 69, 0.55), rgba(11, 37, 69, 0.55)),
+    url('../images/hero.svg') center / cover no-repeat;
+  padding: 120px 0;
+}
+
+.section-title {
+  color: var(--main-blue);
+  border-left: 5px solid var(--main-gold);
+  padding-left: 12px;
+}
+
+.cta {
+  background-color: #f1f3f5;
+  border-radius: 10px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  border: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+}
